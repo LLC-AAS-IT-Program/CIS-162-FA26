@@ -23,8 +23,9 @@ To check if a string is empty or only has white space
 To obtain data without any additional whitespace
 
 ## Snipet Example (C#)
+```csharp
    BadgeName = name.Trim();
-
+```
 
 # Topic: foreach() method
 
