@@ -10,11 +10,12 @@
 To check if a string is empty or only has white space
 
 ## Snipet Example (C#)
+```csharp
 	if (string.IsNullOrWhiteSpace(name))
         {
            BadgeName = "Projectionist";
         }
-
+```
             
 # Topic: Trim() Method
 
@@ -31,6 +32,7 @@ To obtain data without any additional whitespace
 To iterate through a list/array to find a specific value
 
 ## Example (C#)
+```csharp
 bool found = false;
 foreach (BoothPart part in parts)
 {
@@ -39,7 +41,7 @@ foreach (BoothPart part in parts)
         found = true;
     }
 }
-
+```
 
 # Topic: TryParse() method
 
@@ -47,9 +49,11 @@ foreach (BoothPart part in parts)
 To try and change a value to a different type
 
 ## Snipet Example (C#)
-
+```csharp
 if (int.TryParse(text, out units) && units >= 1 && units <= 4)
 {
     return true;
 }
+```
+
 
